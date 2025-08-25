@@ -1,0 +1,4 @@
+name: HiddenDeath
+version: '1.0-SNAPSHOT'
+main: org.limelight.hiddenMessages.HiddenDeath
+api-version: '1.21'
