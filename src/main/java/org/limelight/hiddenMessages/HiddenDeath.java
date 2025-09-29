@@ -17,7 +17,7 @@ public final class HiddenDeath extends JavaPlugin {
             config.set("deathMessages" , false);
             saveConfig();
         }
-        
+
         //Load from config
         boolean joinAndLeaveMessages = config.getBoolean("joinAndLeaveMessages");
         boolean deathMessages = config.getBoolean("deathMessages");
